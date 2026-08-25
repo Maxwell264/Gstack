@@ -1,0 +1,643 @@
+{
+  "tag": "v1.69.1.0",
+  "capturedAt": "2026-08-25T17:36:29.077Z",
+  "capturedFromCommit": "706091cb",
+  "capturedFromBranch": "prompt-token-load-reduction",
+  "totalSkills": 53,
+  "totalCorpusBytes": 2810742,
+  "estTotalCatalogTokens": 4195,
+  "topHeaviest": [
+    {
+      "skill": "ship",
+      "skillMdBytes": 200261,
+      "skillMdLines": 1087,
+      "estTokens": 50065,
+      "tmplBytes": 29080,
+      "descriptionLen": 293,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    {
+      "skill": "plan-ceo-review",
+      "skillMdBytes": 136143,
+      "skillMdLines": 1111,
+      "estTokens": 34036,
+      "tmplBytes": 29028,
+      "descriptionLen": 764,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    {
+      "skill": "office-hours",
+      "skillMdBytes": 116652,
+      "skillMdLines": 1322,
+      "estTokens": 29163,
+      "tmplBytes": 30566,
+      "descriptionLen": 860,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    {
+      "skill": "plan-eng-review",
+      "skillMdBytes": 109707,
+      "skillMdLines": 693,
+      "estTokens": 27427,
+      "tmplBytes": 13955,
+      "descriptionLen": 201,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    {
+      "skill": "plan-devex-review",
+      "skillMdBytes": 109630,
+      "skillMdLines": 1095,
+      "estTokens": 27408,
+      "tmplBytes": 18598,
+      "descriptionLen": 220,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    {
+      "skill": "plan-design-review",
+      "skillMdBytes": 109090,
+      "skillMdLines": 1132,
+      "estTokens": 27273,
+      "tmplBytes": 18463,
+      "descriptionLen": 218,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    {
+      "skill": "land-and-deploy",
+      "skillMdBytes": 94191,
+      "skillMdLines": 966,
+      "estTokens": 23548,
+      "tmplBytes": 21056,
+      "descriptionLen": 160,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    {
+      "skill": "review",
+      "skillMdBytes": 93357,
+      "skillMdLines": 925,
+      "estTokens": 23339,
+      "tmplBytes": 14178,
+      "descriptionLen": 205,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    {
+      "skill": "design-review",
+      "skillMdBytes": 90194,
+      "skillMdLines": 1636,
+      "estTokens": 22549,
+      "tmplBytes": 11674,
+      "descriptionLen": 306,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    {
+      "skill": "autoplan",
+      "skillMdBytes": 86921,
+      "skillMdLines": 1046,
+      "estTokens": 21730,
+      "tmplBytes": 23529,
+      "descriptionLen": 336,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    }
+  ],
+  "skills": {
+    "autoplan": {
+      "skill": "autoplan",
+      "skillMdBytes": 86921,
+      "skillMdLines": 1046,
+      "estTokens": 21730,
+      "tmplBytes": 23529,
+      "descriptionLen": 336,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "benchmark": {
+      "skill": "benchmark",
+      "skillMdBytes": 18585,
+      "skillMdLines": 407,
+      "estTokens": 4646,
+      "tmplBytes": 9378,
+      "descriptionLen": 213,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "benchmark-models": {
+      "skill": "benchmark-models",
+      "skillMdBytes": 14652,
+      "skillMdLines": 282,
+      "estTokens": 3663,
+      "tmplBytes": 6631,
+      "descriptionLen": 217,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "browse": {
+      "skill": "browse",
+      "skillMdBytes": 41115,
+      "skillMdLines": 537,
+      "estTokens": 10279,
+      "tmplBytes": 16895,
+      "descriptionLen": 181,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "canary": {
+      "skill": "canary",
+      "skillMdBytes": 37967,
+      "skillMdLines": 663,
+      "estTokens": 9492,
+      "tmplBytes": 8033,
+      "descriptionLen": 180,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "careful": {
+      "skill": "careful",
+      "skillMdBytes": 3516,
+      "skillMdLines": 88,
+      "estTokens": 879,
+      "tmplBytes": 3400,
+      "descriptionLen": 331,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "codex": {
+      "skill": "codex",
+      "skillMdBytes": 84304,
+      "skillMdLines": 886,
+      "estTokens": 21076,
+      "tmplBytes": 16072,
+      "descriptionLen": 187,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "context-restore": {
+      "skill": "context-restore",
+      "skillMdBytes": 34192,
+      "skillMdLines": 554,
+      "estTokens": 8548,
+      "tmplBytes": 7092,
+      "descriptionLen": 238,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "context-save": {
+      "skill": "context-save",
+      "skillMdBytes": 36552,
+      "skillMdLines": 639,
+      "estTokens": 9138,
+      "tmplBytes": 9293,
+      "descriptionLen": 168,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "cso": {
+      "skill": "cso",
+      "skillMdBytes": 70176,
+      "skillMdLines": 896,
+      "estTokens": 17544,
+      "tmplBytes": 21724,
+      "descriptionLen": 196,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "design-consultation": {
+      "skill": "design-consultation",
+      "skillMdBytes": 71049,
+      "skillMdLines": 841,
+      "estTokens": 17762,
+      "tmplBytes": 9554,
+      "descriptionLen": 890,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "design-html": {
+      "skill": "design-html",
+      "skillMdBytes": 57411,
+      "skillMdLines": 1122,
+      "estTokens": 14353,
+      "tmplBytes": 22567,
+      "descriptionLen": 235,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "design-review": {
+      "skill": "design-review",
+      "skillMdBytes": 90194,
+      "skillMdLines": 1636,
+      "estTokens": 22549,
+      "tmplBytes": 11674,
+      "descriptionLen": 306,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "design-shotgun": {
+      "skill": "design-shotgun",
+      "skillMdBytes": 53700,
+      "skillMdLines": 984,
+      "estTokens": 13425,
+      "tmplBytes": 13331,
+      "descriptionLen": 788,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "devex-review": {
+      "skill": "devex-review",
+      "skillMdBytes": 57118,
+      "skillMdLines": 917,
+      "estTokens": 14280,
+      "tmplBytes": 7984,
+      "descriptionLen": 201,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "diagram": {
+      "skill": "diagram",
+      "skillMdBytes": 14720,
+      "skillMdLines": 282,
+      "estTokens": 3680,
+      "tmplBytes": 6732,
+      "descriptionLen": 359,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "document-generate": {
+      "skill": "document-generate",
+      "skillMdBytes": 44696,
+      "skillMdLines": 863,
+      "estTokens": 11174,
+      "tmplBytes": 15940,
+      "descriptionLen": 334,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "document-release": {
+      "skill": "document-release",
+      "skillMdBytes": 61815,
+      "skillMdLines": 572,
+      "estTokens": 15454,
+      "tmplBytes": 6688,
+      "descriptionLen": 192,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "freeze": {
+      "skill": "freeze",
+      "skillMdBytes": 3787,
+      "skillMdLines": 102,
+      "estTokens": 947,
+      "tmplBytes": 3671,
+      "descriptionLen": 533,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "gstack-upgrade": {
+      "skill": "gstack-upgrade",
+      "skillMdBytes": 15236,
+      "skillMdLines": 364,
+      "estTokens": 3809,
+      "tmplBytes": 15116,
+      "descriptionLen": 163,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "guard": {
+      "skill": "guard",
+      "skillMdBytes": 3401,
+      "skillMdLines": 91,
+      "estTokens": 850,
+      "tmplBytes": 3283,
+      "descriptionLen": 703,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "health": {
+      "skill": "health",
+      "skillMdBytes": 38778,
+      "skillMdLines": 687,
+      "estTokens": 9695,
+      "tmplBytes": 11617,
+      "descriptionLen": 184,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "investigate": {
+      "skill": "investigate",
+      "skillMdBytes": 41276,
+      "skillMdLines": 687,
+      "estTokens": 10319,
+      "tmplBytes": 11566,
+      "descriptionLen": 1241,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "ios-clean": {
+      "skill": "ios-clean",
+      "skillMdBytes": 30760,
+      "skillMdLines": 467,
+      "estTokens": 7690,
+      "tmplBytes": 3743,
+      "descriptionLen": 254,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "ios-design-review": {
+      "skill": "ios-design-review",
+      "skillMdBytes": 31452,
+      "skillMdLines": 470,
+      "estTokens": 7863,
+      "tmplBytes": 4417,
+      "descriptionLen": 209,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "ios-fix": {
+      "skill": "ios-fix",
+      "skillMdBytes": 30581,
+      "skillMdLines": 466,
+      "estTokens": 7645,
+      "tmplBytes": 3574,
+      "descriptionLen": 187,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "ios-qa": {
+      "skill": "ios-qa",
+      "skillMdBytes": 40413,
+      "skillMdLines": 641,
+      "estTokens": 10103,
+      "tmplBytes": 12370,
+      "descriptionLen": 223,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "ios-sync": {
+      "skill": "ios-sync",
+      "skillMdBytes": 31234,
+      "skillMdLines": 464,
+      "estTokens": 7809,
+      "tmplBytes": 4220,
+      "descriptionLen": 269,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "land-and-deploy": {
+      "skill": "land-and-deploy",
+      "skillMdBytes": 94191,
+      "skillMdLines": 966,
+      "estTokens": 23548,
+      "tmplBytes": 21056,
+      "descriptionLen": 160,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "landing-report": {
+      "skill": "landing-report",
+      "skillMdBytes": 33847,
+      "skillMdLines": 530,
+      "estTokens": 8462,
+      "tmplBytes": 6847,
+      "descriptionLen": 195,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "learn": {
+      "skill": "learn",
+      "skillMdBytes": 32584,
+      "skillMdLines": 564,
+      "estTokens": 8146,
+      "tmplBytes": 5594,
+      "descriptionLen": 178,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "make-pdf": {
+      "skill": "make-pdf",
+      "skillMdBytes": 18969,
+      "skillMdLines": 409,
+      "estTokens": 4742,
+      "tmplBytes": 9306,
+      "descriptionLen": 177,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "office-hours": {
+      "skill": "office-hours",
+      "skillMdBytes": 116652,
+      "skillMdLines": 1322,
+      "estTokens": 29163,
+      "tmplBytes": 30566,
+      "descriptionLen": 860,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "open-gstack-browser": {
+      "skill": "open-gstack-browser",
+      "skillMdBytes": 16949,
+      "skillMdLines": 376,
+      "estTokens": 4237,
+      "tmplBytes": 7719,
+      "descriptionLen": 204,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "pair-agent": {
+      "skill": "pair-agent",
+      "skillMdBytes": 41578,
+      "skillMdLines": 764,
+      "estTokens": 10395,
+      "tmplBytes": 13368,
+      "descriptionLen": 167,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "plan-ceo-review": {
+      "skill": "plan-ceo-review",
+      "skillMdBytes": 136143,
+      "skillMdLines": 1111,
+      "estTokens": 34036,
+      "tmplBytes": 29028,
+      "descriptionLen": 764,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "plan-design-review": {
+      "skill": "plan-design-review",
+      "skillMdBytes": 109090,
+      "skillMdLines": 1132,
+      "estTokens": 27273,
+      "tmplBytes": 18463,
+      "descriptionLen": 218,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "plan-devex-review": {
+      "skill": "plan-devex-review",
+      "skillMdBytes": 109630,
+      "skillMdLines": 1095,
+      "estTokens": 27408,
+      "tmplBytes": 18598,
+      "descriptionLen": 220,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "plan-eng-review": {
+      "skill": "plan-eng-review",
+      "skillMdBytes": 109707,
+      "skillMdLines": 693,
+      "estTokens": 27427,
+      "tmplBytes": 13955,
+      "descriptionLen": 201,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "plan-tune": {
+      "skill": "plan-tune",
+      "skillMdBytes": 53917,
+      "skillMdLines": 1024,
+      "estTokens": 13479,
+      "tmplBytes": 26922,
+      "descriptionLen": 327,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "qa": {
+      "skill": "qa",
+      "skillMdBytes": 70385,
+      "skillMdLines": 883,
+      "estTokens": 17596,
+      "tmplBytes": 12792,
+      "descriptionLen": 218,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "qa-only": {
+      "skill": "qa-only",
+      "skillMdBytes": 47283,
+      "skillMdLines": 867,
+      "estTokens": 11821,
+      "tmplBytes": 3851,
+      "descriptionLen": 165,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "retro": {
+      "skill": "retro",
+      "skillMdBytes": 73496,
+      "skillMdLines": 1214,
+      "estTokens": 18374,
+      "tmplBytes": 36523,
+      "descriptionLen": 838,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "review": {
+      "skill": "review",
+      "skillMdBytes": 93357,
+      "skillMdLines": 925,
+      "estTokens": 23339,
+      "tmplBytes": 14178,
+      "descriptionLen": 205,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "scrape": {
+      "skill": "scrape",
+      "skillMdBytes": 15072,
+      "skillMdLines": 320,
+      "estTokens": 3768,
+      "tmplBytes": 5336,
+      "descriptionLen": 167,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "setup-browser-cookies": {
+      "skill": "setup-browser-cookies",
+      "skillMdBytes": 11937,
+      "skillMdLines": 254,
+      "estTokens": 2984,
+      "tmplBytes": 2724,
+      "descriptionLen": 222,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "setup-deploy": {
+      "skill": "setup-deploy",
+      "skillMdBytes": 37025,
+      "skillMdLines": 606,
+      "estTokens": 9256,
+      "tmplBytes": 7805,
+      "descriptionLen": 197,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "setup-gbrain": {
+      "skill": "setup-gbrain",
+      "skillMdBytes": 79139,
+      "skillMdLines": 1060,
+      "estTokens": 19785,
+      "tmplBytes": 27628,
+      "descriptionLen": 325,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "ship": {
+      "skill": "ship",
+      "skillMdBytes": 200261,
+      "skillMdLines": 1087,
+      "estTokens": 50065,
+      "tmplBytes": 29080,
+      "descriptionLen": 293,
+      "hasGateEval": true,
+      "hasPeriodicEval": true
+    },
+    "skillify": {
+      "skill": "skillify",
+      "skillMdBytes": 44087,
+      "skillMdLines": 837,
+      "estTokens": 11022,
+      "tmplBytes": 15338,
+      "descriptionLen": 233,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "spec": {
+      "skill": "spec",
+      "skillMdBytes": 67430,
+      "skillMdLines": 901,
+      "estTokens": 16858,
+      "tmplBytes": 19784,
+      "descriptionLen": 282,
+      "hasGateEval": true,
+      "hasPeriodicEval": false
+    },
+    "sync-gbrain": {
+      "skill": "sync-gbrain",
+      "skillMdBytes": 50908,
+      "skillMdLines": 865,
+      "estTokens": 12727,
+      "tmplBytes": 23886,
+      "descriptionLen": 246,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    },
+    "unfreeze": {
+      "skill": "unfreeze",
+      "skillMdBytes": 1504,
+      "skillMdLines": 49,
+      "estTokens": 376,
+      "tmplBytes": 1386,
+      "descriptionLen": 199,
+      "hasGateEval": false,
+      "hasPeriodicEval": false
+    }
+  }
+}
